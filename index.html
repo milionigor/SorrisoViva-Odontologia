@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SorrisoViva Odontologia | Seu sorriso merece cuidado de verdade</title>
+    
+    <!-- Tipografia Elegante e Moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-text">SorrisoViva.</span>
+            </div>
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <a href="#inicio">Início</a>
+                <a href="#tratamentos">Tratamentos</a>
+                <a href="#equipe">Equipe</a>
+                <a href="#experiencia">Experiência</a>
+            </nav>
+            <a href="#agendamento" class="btn-primary btn-small">Agendar consulta</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Um novo jeito de cuidar do seu sorriso.</h1>
+                    <p>Atendimento personalizado, tecnologia e cuidado em cada detalhe. Experimente a odontologia de alto padrão em Campinas.</p>
+                    <div class="hero-actions">
+                        <a href="#agendamento" class="btn-primary">Agendar consulta</a>
+                        <a href="#tratamentos" class="btn-secondary">Conhecer tratamentos</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="abstract-shape"></div>
+                    <!-- Placeholder premium para imagem -->
+                    <div class="image-placeholder" aria-label="Ambiente moderno da clínica odontológica"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE BENEFÍCIOS -->
+        <section class="benefits bg-light">
+            <div class="container benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon">✨</div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Cada sorriso é único. Nossa abordagem foca nas suas necessidades específicas e conforto.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">👨‍⚕️</div>
+                    <h3>Profissionais Especializados</h3>
+                    <p>Equipe altamente qualificada em diversas áreas da odontologia moderna.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🔬</div>
+                    <h3>Tecnologia Moderna</h3>
+                    <p>Equipamentos de ponta para diagnósticos precisos e tratamentos indolores.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">📱</div>
+                    <h3>Agendamento Simples</h3>
+                    <p>Agende sua consulta online em menos de 2 minutos, direto pelo WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRATAMENTOS -->
+        <section id="tratamentos" class="treatments section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nossos Tratamentos</h2>
+                    <p>Soluções completas para a saúde e estética do seu sorriso.</p>
+                </div>
+                <div class="treatments-grid">
+                    <!-- Cards -->
+                    <article class="treatment-card">
+                        <h3>Avaliação Odontológica</h3>
+                        <p>Check-up completo da sua saúde bucal.</p>
+                        <span class="duration">⏱ 30 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Avaliação Odontológica')">Agendar</button>
+                    </article>
+                    <article class="treatment-card">
+                        <h3>Limpeza e Prevenção</h3>
+                        <p>Remoção de placa, tártaro e polimento.</p>
+                        <span class="duration">⏱ 45 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Limpeza e Prevenção')">Agendar</button>
+                    </article>
+                    <article class="treatment-card">
+                        <h3>Clareamento Dental</h3>
+                        <p>Sorriso mais branco com segurança e tecnologia.</p>
+                        <span class="duration">⏱ 60 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Clareamento Dental')">Agendar</button>
+                    </article>
+                    <article class="treatment-card">
+                        <h3>Avaliação Ortodôntica</h3>
+                        <p>Planejamento para alinhamento dos dentes.</p>
+                        <span class="duration">⏱ 30 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Avaliação Ortodôntica')">Agendar</button>
+                    </article>
+                    <article class="treatment-card">
+                        <h3>Implante Dentário</h3>
+                        <p>Recuperação funcional e estética do sorriso.</p>
+                        <span class="duration">⏱ 60 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Implante Dentário')">Agendar</button>
+                    </article>
+                    <article class="treatment-card">
+                        <h3>Restauração</h3>
+                        <p>Tratamento de cáries e recuperação do dente.</p>
+                        <span class="duration">⏱ 60 minutos</span>
+                        <button class="btn-outline" onclick="selectTreatmentFromCard('Restauração')">Agendar</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EQUIPE -->
+        <section id="equipe" class="team bg-light section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nossa Equipe</h2>
+                    <p>Especialistas dedicados ao seu bem-estar.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="avatar-placeholder">H</div>
+                        <h3>Dra. Helena Martins</h3>
+                        <span class="specialty">Clínica Geral e Estética</span>
+                        <p>Focada em transformar sorrisos com naturalidade e conforto.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-placeholder">R</div>
+                        <h3>Dr. Rafael Almeida</h3>
+                        <span class="specialty">Implantodontia</span>
+                        <p>Especialista em reabilitação oral e cirurgias de alta complexidade.</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-placeholder">C</div>
+                        <h3>Dra. Camila Rocha</h3>
+                        <span class="specialty">Ortodontia</span>
+                        <p>Especialista em alinhadores invisíveis e ortodontia digital.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIÊNCIA / TIMELINE -->
+        <section id="experiencia" class="experience section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Do primeiro clique ao seu atendimento.</h2>
+                    <p>Uma jornada pensada para o seu conforto.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="step-number">01</div>
+                        <h4>Escolha seu tratamento</h4>
+                        <p>Selecione o procedimento desejado.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="step-number">02</div>
+                        <h4>Encontre o melhor horário</h4>
+                        <p>Veja a agenda em tempo real.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="step-number">03</div>
+                        <h4>Confirme pelo WhatsApp</h4>
+                        <p>Agendamento rápido e sem burocracia.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="step-number">04</div>
+                        <h4>Venha cuidar do seu sorriso</h4>
+                        <p>Esperamos você em nossa clínica.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENDAMENTO INTERATIVO -->
+        <section id="agendamento" class="booking-section bg-dark section-padding">
+            <div class="container">
+                <div class="booking-container">
+                    <div class="booking-header">
+                        <h2>Agende sua consulta</h2>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="booking-progress"></div>
+                        </div>
+                    </div>
+
+                    <div class="booking-body" id="booking-app">
+                        <!-- Etapa 1: Tratamento -->
+                        <div class="step active" id="step-1">
+                            <h3>Qual atendimento você precisa?</h3>
+                            <div class="options-grid" id="options-treatment">
+                                <!-- Preenchido via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Etapa 2: Profissional -->
+                        <div class="step" id="step-2">
+                            <button class="btn-back" onclick="prevStep()">← Voltar</button>
+                            <h3>Com quem você gostaria de ser atendido?</h3>
+                            <div class="options-grid" id="options-doctor">
+                                <!-- Preenchido via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Etapa 3: Data -->
+                        <div class="step" id="step-3">
+                            <button class="btn-back" onclick="prevStep()">← Voltar</button>
+                            <h3>Escolha o melhor dia</h3>
+                            <div class="date-scroll" id="options-date">
+                                <!-- Preenchido via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Etapa 4: Horário -->
+                        <div class="step" id="step-4">
+                            <button class="btn-back" onclick="prevStep()">← Voltar</button>
+                            <h3>Escolha seu horário</h3>
+                            <div class="time-legend">
+                                <span><span class="dot available"></span> Disponível</span>
+                                <span><span class="dot selected"></span> Selecionado</span>
+                                <span><span class="dot unavailable"></span> Indisponível</span>
+                            </div>
+                            <div class="time-grid" id="options-time">
+                                <!-- Preenchido via JS -->
+                            </div>
+                            <p id="temp-reserve-msg" class="reserve-msg hidden">Horário reservado temporariamente por 5 minutos.</p>
+                        </div>
+
+                        <!-- Etapa 5: Dados -->
+                        <div class="step" id="step-5">
+                            <button class="btn-back" onclick="prevStep()">← Voltar</button>
+                            <h3>Seus dados</h3>
+                            <form id="patient-form" class="patient-form">
+                                <div class="input-group">
+                                    <label for="patient-name">Nome completo</label>
+                                    <input type="text" id="patient-name" required placeholder="Ex: João Silva">
+                                </div>
+                                <div class="input-group">
+                                    <label for="patient-whatsapp">WhatsApp</label>
+                                    <input type="tel" id="patient-whatsapp" required placeholder="(11) 99999-9999">
+                                </div>
+                                <button type="submit" class="btn-primary w-100 mt-2">Revisar Agendamento</button>
+                            </form>
+                        </div>
+
+                        <!-- Etapa 6: Resumo -->
+                        <div class="step" id="step-6">
+                            <button class="btn-back" onclick="prevStep()">← Voltar</button>
+                            <h3>Resumo do seu atendimento</h3>
+                            <div class="summary-card">
+                                <div class="summary-item">
+                                    <span class="label">Procedimento:</span>
+                                    <span class="value" id="sum-treatment"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Profissional:</span>
+                                    <span class="value" id="sum-doctor"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Data:</span>
+                                    <span class="value" id="sum-date"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Horário:</span>
+                                    <span class="value" id="sum-time"></span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Paciente:</span>
+                                    <span class="value" id="sum-name"></span>
+                                </div>
+                            </div>
+                            <button class="btn-whatsapp w-100" onclick="confirmBooking()">
+                                <span>Confirmar pelo WhatsApp</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEPOIMENTOS -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>O que dizem sobre nós</h2>
+                    <p>Experiências reais de pacientes que confiam na SorrisoViva.</p>
+                    <small style="color:#888;">*Dados fictícios para fins de demonstração.</small>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"A clínica é linda e o atendimento impecável. A Dra. Helena foi super atenciosa e me deixou muito tranquilo."</p>
+                        <strong>- Marcos T.</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Agendamento super fácil pelo site. Cheguei na hora e já fui atendida. Tecnologia de ponta."</p>
+                        <strong>- Sofia L.</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq bg-light section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Dúvidas Frequentes</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Como funciona o agendamento?</summary>
+                        <p>Basta selecionar o tratamento, profissional e horário desejado acima. Você será redirecionado para o WhatsApp com todos os dados prontos para confirmação imediata.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Posso remarcar minha consulta?</summary>
+                        <p>Sim, basta nos enviar uma mensagem pelo WhatsApp com pelo menos 24 horas de antecedência.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Vocês atendem crianças?</summary>
+                        <p>Sim, contamos com odontopediatria especializada para garantir que os pequenos tenham uma ótima experiência.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>O atendimento é particular?</summary>
+                        <p>Sim, somos uma clínica particular focada em oferecer uma experiência premium e personalizada. Emitimos nota fiscal para reembolso do seu plano.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO -->
+        <section class="location section-padding">
+            <div class="container location-grid">
+                <div class="location-info">
+                    <h2>Onde estamos</h2>
+                    <p>Av. Coronel Silva Telles, 1000 - Cambuí<br>Campinas - SP, 13024-001</p>
+                    <p><em>(Endereço fictício)</em></p>
+                    <button class="btn-outline mt-2">Como chegar no Maps</button>
+                </div>
+                <div class="map-placeholder">
+                    <span>Mapa Simulado</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="cta-final section-padding">
+            <div class="container text-center">
+                <h2>Seu próximo sorriso começa aqui.</h2>
+                <br>
+                <a href="#agendamento" class="btn-primary">Agendar minha consulta</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>SorrisoViva.</h3>
+                <p>Seu sorriso merece cuidado de verdade.</p>
+                <p class="city">Campinas - SP</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 SorrisoViva Odontologia. Projeto fictício para portfólio.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
